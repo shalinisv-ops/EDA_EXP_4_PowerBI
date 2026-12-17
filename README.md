@@ -70,7 +70,20 @@ Create the following measures:
     Analyze the results and identify useful business insights.      
 
 **Output**
-<img width="1067" height="608" alt="Screenshot 2026-12-18 034027" src="https://github.com/user-attachments/assets/cb2001f7-6505-4413-a7b8-467edcab45f9" />
+<img width="647" height="647" alt="image" src="https://github.com/user-attachments/assets/1074b075-eaf9-492c-a932-0bdf2d1fa41a" />
+
+
+
+**Meaningful Insights**
+1. Category vs Sales: Home generates the highest sales, closely followed by Fitness, while Accessories records the lowest sales.
+
+2. Sales Channel vs Sales: Website generates the highest sales, while Mobile App records slightly lower sales. The difference between channels is small.
+
+3. Payment Method vs Sales: Debit Card contributes the highest sales, followed by Credit Card and PayPal.
+
+4. Category vs Quantity: Home has the highest quantity sold, followed by Fitness, while Accessories has the lowest quantity sold.
+
+5. Unit Price vs Quantity: There is no strong relationship between unit price and quantity sold, indicating that higher-priced products are not always purchased in lower quantities.
 
 
 
