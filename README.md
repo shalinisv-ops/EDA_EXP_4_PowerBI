@@ -70,6 +70,8 @@ Create the following measures:
     Analyze the results and identify useful business insights.      
 
 **Output**
+<img width="1067" height="608" alt="Screenshot 2026-12-18 034027" src="https://github.com/user-attachments/assets/cb2001f7-6505-4413-a7b8-467edcab45f9" />
+
 
 
 **Result**
